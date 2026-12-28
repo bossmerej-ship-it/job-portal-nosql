@@ -1,0 +1,23 @@
+{
+  "_id": { "$oid": "676a20000000000000000001" },
+  "company": {
+    "_id": { "$oid": "676a10000000000000000001" },
+    "name": "Tulpar Soft",
+    "verified": true
+  },
+  "title": "Junior Node.js Developer",
+  "description": "Build and support REST APIs for a delivery tracking service.",
+  "city": "Astana",
+  "workFormat": "hybrid",
+  "employmentType": "full-time",
+  "level": "junior",
+  "salary": { "min": 350000, "max": 500000, "currency": "KZT" },
+  "skills": ["JavaScript", "Node.js", "MongoDB", "Git"],
+  "status": "open",
+  "publishedAt": { "$date": "2026-12-14T08:00:00Z" },
+  "expiresAt": { "$date": "2027-01-28T08:00:00Z" },
+  "stats": {
+    "applications": 27,
+    "lastApplicationAt": { "$date": "2026-12-27T15:42:00Z" }
+  }
+}

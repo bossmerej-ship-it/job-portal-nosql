@@ -1,0 +1,12 @@
+{
+  "_id": { "$oid": "676a10000000000000000001" },
+  "name": "Tulpar Soft",
+  "industry": "IT",
+  "size": "51-200",
+  "city": "Astana",
+  "description": "Product company that builds logistics software for Central Asia.",
+  "website": "https://tulparsoft.example.com",
+  "contactEmail": "hr@tulparsoft.example.com",
+  "verified": true,
+  "createdAt": { "$date": "2026-02-10T09:00:00Z" }
+}

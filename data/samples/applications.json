@@ -1,0 +1,38 @@
+{
+  "_id": { "$oid": "676a40000000000000000001" },
+  "vacancy": {
+    "_id": { "$oid": "676a20000000000000000001" },
+    "title": "Junior Node.js Developer"
+  },
+  "company": {
+    "_id": { "$oid": "676a10000000000000000001" },
+    "name": "Tulpar Soft"
+  },
+  "candidate": {
+    "_id": { "$oid": "676a30000000000000000001" },
+    "fullName": "Aliya Serikova",
+    "headline": "Junior backend developer",
+    "yearsExperience": 1.5,
+    "skills": ["JavaScript", "Node.js", "MongoDB", "Docker"]
+  },
+  "coverLetter": "I have built Express and MongoDB services for 18 months.",
+  "expectedSalary": 400000,
+  "status": "interview",
+  "statusHistory": [
+    { "status": "submitted", "at": { "$date": "2026-12-16T10:15:00Z" } },
+    { "status": "viewed", "at": { "$date": "2026-12-17T06:30:00Z" } },
+    { "status": "interview", "at": { "$date": "2026-12-18T09:00:00Z" } }
+  ],
+  "interviews": [
+    {
+      "type": "technical",
+      "format": "online",
+      "scheduledAt": { "$date": "2026-12-29T10:00:00Z" },
+      "durationMin": 60,
+      "interviewer": "Daniyar Akhmetov",
+      "result": "pending"
+    }
+  ],
+  "appliedAt": { "$date": "2026-12-16T10:15:00Z" },
+  "updatedAt": { "$date": "2026-12-18T09:00:00Z" }
+}

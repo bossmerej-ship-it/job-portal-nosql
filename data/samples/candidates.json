@@ -1,0 +1,25 @@
+{
+  "_id": { "$oid": "676a30000000000000000001" },
+  "fullName": "Aliya Serikova",
+  "email": "aliya.serikova@example.com",
+  "phone": "+7 700 000 00 01",
+  "city": "Astana",
+  "headline": "Junior backend developer",
+  "skills": ["JavaScript", "Node.js", "MongoDB", "Docker"],
+  "experience": [
+    {
+      "company": "Nomad Apps",
+      "position": "Backend intern",
+      "from": { "$date": "2025-06-16T00:00:00Z" },
+      "to": null,
+      "description": "Wrote Express endpoints and unit tests."
+    }
+  ],
+  "education": [
+    { "university": "Astana IT University", "degree": "Bachelor", "field": "Software Engineering", "year": 2027 }
+  ],
+  "expectedSalary": 400000,
+  "visible": true,
+  "createdAt": { "$date": "2026-09-03T12:20:00Z" },
+  "updatedAt": { "$date": "2026-12-10T18:05:00Z" }
+}
