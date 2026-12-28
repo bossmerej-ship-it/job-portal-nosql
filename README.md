@@ -2,6 +2,9 @@
 
 Semester project for Advanced Databases (NoSQL), topic 11.
 
+**Team:** Merey Kuatbay, Maxim Samarin, Timur Naumov  
+**Group:** SE-2537
+
 ## Assignment 3
 
 - `docs/a3/` - ERD and CRD (PNG and editable draw.io files)
