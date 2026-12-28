@@ -187,3 +187,7 @@ db.createCollection("applications", {
   validationLevel: "strict",
   validationAction: "error"
 });
+
+// Keep business keys unique even if two requests arrive at the same time.
+db.candidates.createIndex({ email: 1 }, { unique: true });
+db.applications.createIndex({ "vacancy._id": 1, "candidate._id": 1 }, { unique: true });

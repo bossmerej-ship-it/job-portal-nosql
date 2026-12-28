@@ -71,3 +71,20 @@ vacancies load through `mongoimport`; candidates and applications load through
 The Node.js demo selects an open vacancy, reads its latest submitted application
 (operation 4) and marks it viewed (operation 6). It updates the status and history
 in one write. The demo changes the database, so use the local seed database.
+
+### Run the ten CRUD queries
+
+Run these in order on the freshly seeded local database. The commands create
+one application, update its status, rename one sample company and delete two
+unpublished demo drafts.
+
+```sh
+for file in queries/midterm/q*.js; do
+  mongosh "$MONGODB_URI/job_portal_midterm" --file "$file" || break
+done
+mongosh "$MONGODB_URI/job_portal_midterm" --file data/verify_references.js
+```
+
+Q08 uses the same company ID to update the source document and both copies.
+If a later write fails, they can temporarily disagree. Run Q08 again to finish
+the rename. The same `$set` operations can safely run more than once.
