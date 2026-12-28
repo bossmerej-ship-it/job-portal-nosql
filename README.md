@@ -14,9 +14,13 @@ Collections: `companies`, `vacancies`, `candidates`, `applications`.
 
 ### Try the sample queries
 
-With a local MongoDB instance running, import into a fresh database:
+With MongoDB Community Server 8.x running locally, create the validated collections
+and import the Assignment 3 samples into a fresh database. The commands use
+`mongosh` and `mongoimport` from MongoDB Database Tools.
 
 ```sh
+mongosh job_portal_a3 --file schema/create_collections.js
+
 for collection in companies vacancies candidates applications; do
   mongoimport --db job_portal_a3 --collection "$collection" \
     --file "data/samples/$collection.json"
