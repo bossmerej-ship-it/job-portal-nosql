@@ -1,0 +1,13 @@
+{
+  "name": "job-portal-nosql",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "generate": "node data/generate_data.js",
+    "seed": "node --env-file=.env data/insert_data.js",
+    "demo": "node --env-file=.env app/midterm.js"
+  },
+  "dependencies": {
+    "mongodb": "8.0.0"
+  }
+}
